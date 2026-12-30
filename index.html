@@ -226,7 +226,7 @@ ORDER BY i.dchdate, i.dchtime, i.an</pre>
     <span class="by">ออกแบบและพัฒนาโดย</span><br>
     <span class="nm">นายแพทย์กุลพล ตั้งรัตนาพิบูล</span><br>
     นายแพทย์ชำนาญการ (ด้านเวชกรรม)<br>
-    ปฏิบัติหน้าที่ผู้อำนวยการ<a href="https://www.songkwaehospital.com/" target="_blank" rel="noopener">โรงพยาบาลสองแคว</a> อำเภอสองแคว จังหวัดน่าน
+    ปฏิบัติหน้าที่ผู้อำนวยการ<a href="https://www.ckhospital.net/home/index.php" target="_blank" rel="noopener">โรงพยาบาลเชียงกลาง</a> อำเภอเชียงกลาง จังหวัดน่าน
   </footer>
 </div>
 
@@ -535,9 +535,9 @@ async function buildExcel() {
     ['ส่วนต่างสุทธิ (ยอดชดเชยทั้งสิ้น − ตั้งลูกหนี้)', s.matched, s.netAll],
   ], [58, 14, 20], [3], false);
   [[21, 'FFE2EFDA'], [22, 'FFFCE4D6']].forEach(([row, c]) => [1, 2, 3].forEach(j => ws.getRow(row).getCell(j).fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: c } }));
-  ['ออกแบบและพัฒนาโดย', 'นายแพทย์กุลพล ตั้งรัตนาพิบูล', 'นายแพทย์ชำนาญการ (ด้านเวชกรรม)', 'ปฏิบัติหน้าที่ผู้อำนวยการโรงพยาบาลสองแคว อำเภอสองแคว จังหวัดน่าน'].forEach((t, i) => {
+  ['ออกแบบและพัฒนาโดย', 'นายแพทย์กุลพล ตั้งรัตนาพิบูล', 'นายแพทย์ชำนาญการ (ด้านเวชกรรม)', 'ปฏิบัติหน้าที่ผู้อำนวยการโรงพยาบาลเชียงกลาง อำเภอเชียงกลาง จังหวัดน่าน'].forEach((t, i) => {
     const c = ws.getCell('A' + (26 + i));
-    c.value = i === 3 ? { text: t, hyperlink: 'https://www.songkwaehospital.com/' } : t;
+    c.value = i === 3 ? { text: t, hyperlink: 'https://www.ckhospital.net/home/index.php' } : t;
     c.font = { name: F, size: 13, bold: i === 1, color: { argb: i === 3 ? 'FF0D6A62' : 'FF595959' }, underline: i === 3 };
   });
 
